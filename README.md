@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Conan 👋
 
-<!--
-**conanology/conanology** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build production-focused AI systems, automation pipelines, and developer tooling.
 
-Here are some ideas to get you started:
+## What I’m working on
+- **Nexus-AI**: end-to-end AI video production pipeline (research → script → voice → render → publish).
+- **Cloud-native orchestration** with Node.js, TypeScript, pnpm monorepos, and CI automation.
+- **Reliability and security hardening** for agentic workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core stack
+- **Languages**: TypeScript, JavaScript, Python, SQL
+- **Backend**: Node.js, Express, Cloud Run
+- **AI/ML**: Gemini APIs, LLM orchestration, multimodal pipelines
+- **Media**: Remotion, ffmpeg, audio/post-processing pipelines
+- **Infra/DevEx**: pnpm workspaces, Turborepo, GitHub Actions, Terraform
+
+## Engineering focus
+- Clean architecture and package boundaries
+- Deterministic testability in AI-heavy systems
+- Secure-by-default integrations and secret hygiene
+- CI gates that match real production behavior
+
+## Featured repository
+- [nexus-ai](https://github.com/conanology/nexus-ai) — production-grade AI video automation monorepo
+
+## Contact
+- GitHub: [@conanology](https://github.com/conanology)
+
+---
+*Always shipping, always improving quality.*
